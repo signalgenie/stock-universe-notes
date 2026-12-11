@@ -1,0 +1,828 @@
+[
+  {
+    "symbol": "CUMMINSIND",
+    "name": "Cummins India",
+    "sector": "Industrials",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports",
+    "sector": "Logistics",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BEL",
+    "name": "Bharat Electronics",
+    "sector": "Defence",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CGPOWER",
+    "name": "CG Power",
+    "sector": "Electricals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "COALINDIA",
+    "name": "Coal India",
+    "sector": "Mining",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "DIVISLAB",
+    "name": "Divi's Labs",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors",
+    "sector": "Auto",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "name": "Hero MotoCorp",
+    "sector": "Auto",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HINDALCO",
+    "name": "Hindalco",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra",
+    "sector": "Auto",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "INDIANB",
+    "name": "Indian Bank",
+    "sector": "Banking",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BIOCON",
+    "name": "Biocon",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "UNIONBANK",
+    "name": "Union Bank of India",
+    "sector": "Banking",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "APOLLO",
+    "name": "Apollo Micro Systems",
+    "sector": "Defence",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "LLOYDSENGG",
+    "name": "Lloyds Engineering Works",
+    "sector": "Capital Goods",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "FCL",
+    "name": "Fineotex Chemical",
+    "sector": "Chemicals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "KEI",
+    "name": "KEI Industries Limited",
+    "sector": "Industrials / Electrical Equipment & Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power Limited",
+    "sector": "Utilities / Utilities - Independent Power Producers",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CHENNPETRO",
+    "name": "Chennai Petroleum Corporation Limited",
+    "sector": "Energy / Oil & Gas Refining & Marketing",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GMRAIRPORT",
+    "name": "GMR AIRPORTS LIMITED",
+    "sector": "Industrials / Airports & Air Services",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "LALPATHLAB",
+    "name": "Dr. Lal Path Labs Ltd.",
+    "sector": "Healthcare / Diagnostics & Research",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "LUMAXTECH",
+    "name": "Lumax Auto Technologies Limited",
+    "sector": "Consumer Cyclical / Auto Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "VIYASH",
+    "name": "Viyash Scientific Limited",
+    "sector": "Healthcare / Drug Manufacturers - Specialty & Generic",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SONACOMS",
+    "name": "Sona BLW Precision Forgings Limited",
+    "sector": "Consumer Cyclical / Auto Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Limited",
+    "sector": "Consumer Cyclical / Auto Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ENGINERSIN",
+    "name": "Engineers India Limited",
+    "sector": "Industrials / Engineering & Construction",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SOLARINDS",
+    "name": "Solar Industries India Limited",
+    "sector": "Basic Materials / Specialty Chemicals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CUPID",
+    "name": "Cupid Limited",
+    "sector": "Consumer Defensive / Household & Personal Products",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "JINDALSTEL",
+    "name": "JINDAL STEEL LIMITED",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "LTF",
+    "name": "L&T Finance Limited",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GLENMARK",
+    "name": "Glenmark Pharmaceuticals Limited",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "IFCI",
+    "name": "IFCI Limited",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "INDSWFTLAB",
+    "name": "Ind-Swift Laboratories",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NEOGEN",
+    "name": "Neogen Chemicals",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NLCINDIA",
+    "name": "NLC India",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SOUTHBANK",
+    "name": "South Indian Bank",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "UNIVCABLES",
+    "name": "Universal Cables",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "AJANTPHARM",
+    "name": "Ajanta Pharma",
+    "sector": null,
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MBAPL",
+    "name": "Madhya Bharat Agro Products Limited",
+    "sector": "Basic Materials / Agricultural Inputs",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GRWRHITECH",
+    "name": "Garware Hi-Tech Films Limited",
+    "sector": "Basic Materials / Specialty Chemicals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "KMEW",
+    "name": "Knowledge Marine & Engineering Works Limited",
+    "sector": "Industrials / Marine Shipping",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MAHABANK",
+    "name": "Bank of Maharashtra",
+    "sector": "Financial Services / Banks - Regional",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "EBGNG",
+    "name": "GNG Electronics Limited",
+    "sector": "Technology / Computer Hardware",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NAZARA",
+    "name": "Nazara Technologies Limited",
+    "sector": "Communication Services / Electronic Gaming & Multimedia",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "RATNAVEER",
+    "name": "Ratnaveer Precision Engineering Limited",
+    "sector": "Basic Materials / Steel",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SSWL",
+    "name": "Steel Strips Wheels Limited",
+    "sector": "Consumer Cyclical / Auto Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GENUSPOWER",
+    "name": "Genus Power Infrastructures",
+    "sector": "Industrials / Electrical Equipment",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CEMPRO",
+    "name": "Cemindia Projects Limited",
+    "sector": "Industrials / Engineering & Construction",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HDFCAMC",
+    "name": "HDFC Asset Management Company Limited",
+    "sector": "Financial Services / Asset Management",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals",
+    "sector": "Healthcare",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ARVIND",
+    "name": "Arvind Limited",
+    "sector": "Consumer Cyclical / Textile Manufacturing",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "LUMAXIND",
+    "name": "Lumax Industries Limited",
+    "sector": "Consumer Cyclical / Auto Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "IIFL",
+    "name": "IIFL Finance Limited",
+    "sector": "Financial Services / Credit Services",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MARINE",
+    "name": "Marine Electricals (India) Limited",
+    "sector": "Industrials / Electrical Equipment & Parts",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer Products",
+    "sector": "FMCG",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank Limited",
+    "sector": "Financial Services / Banks - Regional",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ETERNAL",
+    "name": "ETERNAL LIMITED",
+    "sector": "Consumer Cyclical / Internet Retail",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "DCBBANK",
+    "name": "DCB Bank Limited",
+    "sector": "Financial Services / Banks - Regional",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SYRMA",
+    "name": "Syrma SGS Technology",
+    "sector": "Electronics",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "name": "JSW Steel",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SHILPAMED",
+    "name": "Shilpa Medicare",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CENTUM",
+    "name": "Centum Electronics",
+    "sector": "Electronics / Defence",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GVT&D",
+    "name": "GE Vernova T&D India",
+    "sector": "Power Equipment",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SHAILY",
+    "name": "Shaily Engineering",
+    "sector": "Packaging / Plastics",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SHYAMMETL",
+    "name": "Shyam Metalics and Energy",
+    "sector": "Steel",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ALIVUS",
+    "name": "Alivus Life Sciences",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank",
+    "sector": "Banking",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "AUBANK",
+    "name": "AU Small Finance Bank",
+    "sector": "Banking",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MEDANTA",
+    "name": "Global Health (Medanta)",
+    "sector": "Healthcare",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BHEL",
+    "name": "BHEL",
+    "sector": "Capital Goods",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HAL",
+    "name": "HAL",
+    "sector": "Defence",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "BSE",
+    "name": "BSE Ltd",
+    "sector": "Exchange",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HFCL-BE",
+    "name": "HFCL",
+    "sector": "Telecom",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CARERATING",
+    "name": "CARE Ratings",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "HIRECT",
+    "name": "Hirect",
+    "sector": "Capital Goods",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NATIONALUM",
+    "name": "National Aluminium",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TMCV",
+    "name": "Tata Motors CV",
+    "sector": "Automobile",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TVSMOTOR",
+    "name": "TVS Motor",
+    "sector": "Automobile",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "VAML",
+    "name": "VAML",
+    "sector": "Diversified",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "SAIL",
+    "name": "SAIL",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "WABAG",
+    "name": "VA Tech Wabag",
+    "sector": "Infrastructure",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "PARAS",
+    "name": "Paras Defence and Space Technologies",
+    "sector": "Defence",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "DATAPATTNS",
+    "name": "Data Patterns India",
+    "sector": "Defence Electronics",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ABCAPITAL",
+    "name": "Aditya Birla Capital",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GROWW",
+    "name": "Groww (Billionbrains Garage Ventures)",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "JSWINFRA",
+    "name": "JSW Infrastructure",
+    "sector": "Infrastructure",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ANGELONE",
+    "name": "Angel One",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "KARURVYSYA",
+    "name": "Karur Vysya Bank",
+    "sector": "Banking",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MANAPPURAM",
+    "name": "Manappuram Finance",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "USHAMART",
+    "name": "Usha Martin",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GRANULES",
+    "name": "Granules India",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CARTRADE",
+    "name": "CarTrade Tech",
+    "sector": "Consumer Cyclical / Internet Content",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "STLTECH-BE",
+    "name": "Sterlite Technologies",
+    "sector": "Technology / Communication Equipment",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CHOLAFIN",
+    "name": "Cholamandalam Investment and Finance",
+    "sector": "Financial Services / Credit Services",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TFCILTD",
+    "name": "Tourism Finance Corp of India",
+    "sector": "NBFC",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "REDINGTON",
+    "name": "Redington",
+    "sector": "IT Distribution",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MOTHERSON",
+    "name": "Samvardhana Motherson",
+    "sector": "Auto Ancillary",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TITAN",
+    "name": "Titan Company",
+    "sector": "Consumer Durables",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India",
+    "sector": "FMCG",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr Reddy's Laboratories",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "PTC",
+    "name": "PTC India",
+    "sector": "Power Trading",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries",
+    "sector": "Diversified",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MCX",
+    "name": "MCX",
+    "sector": "Exchange",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank",
+    "sector": "Finance",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "THERMAX",
+    "name": "Thermax",
+    "sector": "Industrials",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "APARINDS",
+    "name": "Apar Industries",
+    "sector": "Cables",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "WELCORP",
+    "name": "Welspun Corp",
+    "sector": "Metals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "CCL",
+    "name": "CCL Products",
+    "sector": "FMCG",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "POWERINDIA",
+    "name": "Hitachi Energy India",
+    "sector": "Capital Goods",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "TDPOWERSYS",
+    "name": "TD Power Systems",
+    "sector": "Industrials",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "AUROPHARMA",
+    "name": "Aurobindo Pharma",
+    "sector": "Pharma",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "MANORAMA",
+    "name": "Manorama Industries",
+    "sector": "FMCG",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences",
+    "sector": "Healthcare",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "NAVINFLUOR",
+    "name": "Navin Fluorine International",
+    "sector": "Basic Materials / Chemicals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  },
+  {
+    "symbol": "PIDILITIND",
+    "name": "Pidilite Industries",
+    "sector": "Basic Materials / Chemicals",
+    "tier": "Active \u2014 Full Rotation",
+    "note": "Eligible for new positions under all applicable screens."
+  }
+]

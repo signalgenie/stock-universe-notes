@@ -1,0 +1,342 @@
+[
+  {
+    "symbol": "SHANTIGOLD",
+    "category": "grinder",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "SRF",
+    "category": "grinder",
+    "date": "2026-11-13"
+  },
+  {
+    "symbol": "FINEORG",
+    "category": "grinder",
+    "date": "2026-11-13"
+  },
+  {
+    "symbol": "STLTECH",
+    "category": "grinder",
+    "date": "2026-11-03"
+  },
+  {
+    "symbol": "DIXON",
+    "category": "grinder",
+    "date": "2026-11-02"
+  },
+  {
+    "symbol": "MODEFENCE",
+    "category": "grinder",
+    "date": "2026-10-25"
+  },
+  {
+    "symbol": "LUMAXTECH",
+    "category": "grinder",
+    "date": "2026-10-13"
+  },
+  {
+    "symbol": "ANGELONE",
+    "category": "grinder",
+    "date": "2026-10-05"
+  },
+  {
+    "symbol": "SIMMOND",
+    "category": "liquidity",
+    "date": "2026-11-03"
+  },
+  {
+    "symbol": "A2ZINFRA",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "ADOR",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "AEPL",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "ARSHIYA-BZ",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "ATLANTAA",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "BCPL",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "BFUTILITIE",
+    "category": "liquidity",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "KRISHNADEF",
+    "category": "low_trade_count",
+    "date": "2026-08-28"
+  },
+  {
+    "symbol": "VADILALIND",
+    "category": "low_trade_count",
+    "date": "2026-08-28"
+  },
+  {
+    "symbol": "NATIONALUM",
+    "category": "low_trade_count",
+    "date": "2026-08-24"
+  },
+  {
+    "symbol": "HINDPETRO",
+    "category": "low_trade_count",
+    "date": "2026-08-24"
+  },
+  {
+    "symbol": "GMDCLTD",
+    "category": "low_trade_count",
+    "date": "2026-08-24"
+  },
+  {
+    "symbol": "BANKBARODA",
+    "category": "low_trade_count",
+    "date": "2026-08-24"
+  },
+  {
+    "symbol": "ADVAIT",
+    "category": "low_trade_count",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "AEQUS",
+    "category": "low_trade_count",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "FACT",
+    "category": "low_liquidity",
+    "date": "2026-11-13"
+  },
+  {
+    "symbol": "ABANSENT",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "AKCAPIT",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "KIRANVYPAR",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "PIONRINV",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "PML",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "SHARDUL",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "APOORVA",
+    "category": "low_liquidity",
+    "date": "2026-08-26"
+  },
+  {
+    "symbol": "ATHERENERG",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "STYLEBAAZA",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "SKYGOLD",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "CPPLUS",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "THELEELA",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "ACMESOLAR",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "YATHARTH",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "VINCOFE",
+    "category": "fundamental_redflag",
+    "date": "2026-12-01"
+  },
+  {
+    "symbol": "SIGMAADV",
+    "category": "unknown_stat_filter",
+    "date": "2026-08-24"
+  },
+  {
+    "symbol": "SIKA",
+    "category": "unknown_stat_filter",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "JNPR",
+    "category": "unknown_stat_filter",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "ONIXSOLAR",
+    "category": "unknown_stat_filter",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "MAHSCOOTER",
+    "category": "unknown_stat_filter",
+    "date": "2026-07-31"
+  },
+  {
+    "symbol": "SHARDACROP",
+    "category": "unknown_stat_filter",
+    "date": "2026-07-31"
+  },
+  {
+    "symbol": "VOLTAS",
+    "category": "unknown_stat_filter",
+    "date": "2026-07-31"
+  },
+  {
+    "symbol": "HEIDELBERG",
+    "category": "unknown_stat_filter",
+    "date": "2026-07-31"
+  },
+  {
+    "symbol": "ITDC",
+    "category": "negative_expectancy",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "RTNPOWER",
+    "category": "negative_expectancy",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "3MINDIA",
+    "category": "negative_expectancy",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "PRESTIGE",
+    "category": "negative_expectancy",
+    "date": "2026-08-21"
+  },
+  {
+    "symbol": "PREMIERENE",
+    "category": "negative_expectancy",
+    "date": "2026-08-21"
+  },
+  {
+    "symbol": "GMMPFAUDLR",
+    "category": "negative_expectancy",
+    "date": "2026-08-06"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "category": "negative_expectancy",
+    "date": "2026-08-04"
+  },
+  {
+    "symbol": "HINDZINC",
+    "category": "resilience_slow_recovery",
+    "date": "2026-09-22"
+  },
+  {
+    "symbol": "OBEROIRLTY",
+    "category": "resilience_slow_recovery",
+    "date": "2026-08-18"
+  },
+  {
+    "symbol": "TMPV",
+    "category": "resilience_slow_recovery",
+    "date": "2026-08-01"
+  },
+  {
+    "symbol": "POLYCAB",
+    "category": "resilience_slow_recovery",
+    "date": "2026-08-01"
+  },
+  {
+    "symbol": "BANKBARODA",
+    "category": "resilience_slow_recovery",
+    "date": "2026-08-01"
+  },
+  {
+    "symbol": "COFORGE",
+    "category": "sector_policy",
+    "date": "2026-11-25"
+  },
+  {
+    "symbol": "OFSS",
+    "category": "sector_policy",
+    "date": "2026-11-25"
+  },
+  {
+    "symbol": "PERSISTENT",
+    "category": "sector_policy",
+    "date": "2026-11-25"
+  },
+  {
+    "symbol": "TECHM",
+    "category": "sector_policy",
+    "date": "2026-11-25"
+  },
+  {
+    "symbol": "PATELENG",
+    "category": "low_win_rate",
+    "date": "2026-08-23"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "category": "low_win_rate",
+    "date": "2026-08-04"
+  },
+  {
+    "symbol": "PIDILITIND",
+    "category": "low_win_rate",
+    "date": "2026-08-04"
+  },
+  {
+    "symbol": "MONOLITHISCHINDIA",
+    "category": "sme_ineligible",
+    "date": "2026-07-31"
+  }
+]

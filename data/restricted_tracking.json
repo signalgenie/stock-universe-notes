@@ -1,0 +1,282 @@
+[
+  {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises",
+    "sector": "Diversified",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "BPCL",
+    "name": "BPCL",
+    "sector": "Energy",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "sector": "Banking",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "INDIGO",
+    "name": "InterGlobe Aviation Limited",
+    "sector": "Industrials / Airlines",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ASHAPURMIN",
+    "name": "Ashapura Minechem",
+    "sector": null,
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "OIL",
+    "name": "Oil India",
+    "sector": "Oil & Gas",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ALKYLAMINE",
+    "name": "Alkyl Amines Chemicals",
+    "sector": "Chemicals",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "DELTACORP",
+    "name": "Delta Corp",
+    "sector": "Leisure/Gaming",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "HCC",
+    "name": "Hindustan Construction Co",
+    "sector": "Infra/Construction",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "HUDCO",
+    "name": "HUDCO",
+    "sector": "Finance/PSU",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "IRFC",
+    "name": "Indian Railway Finance Corp",
+    "sector": "Finance/PSU",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "JIOFIN",
+    "name": "Jio Financial Services",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries",
+    "sector": "Diversified/Oil&Gas",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ROUTE",
+    "name": "Route Mobile",
+    "sector": "IT/Telecom",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "TATACHEM",
+    "name": "Tata Chemicals",
+    "sector": "Chemicals",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "TMPV",
+    "name": "Tata Motors Passenger Vehicles",
+    "sector": "Auto",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "VIVIMEDLAB-BE",
+    "name": "Vivimed Labs",
+    "sector": "Pharma",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "VOLTAS",
+    "name": "Voltas",
+    "sector": "Consumer Durables",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "BATAINDIA",
+    "name": "Bata India",
+    "sector": "Consumer/Footwear",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "CDSL",
+    "name": "Central Depository Services",
+    "sector": "Finance/Capital Markets",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "CPSEETF",
+    "name": "CPSE ETF",
+    "sector": "ETF",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "GSFC",
+    "name": "Gujarat State Fertilizers & Chem",
+    "sector": "Chemicals/PSU",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "SULA",
+    "name": "Sula Vineyards",
+    "sector": "Consumer/Beverages",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "UCOBANK",
+    "name": "UCO Bank",
+    "sector": "PSU Bank",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "HINDPETRO",
+    "name": "Hindustan Petroleum",
+    "sector": "Oil&Gas/PSU",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ATGL",
+    "name": "Adani Total Gas",
+    "sector": "Oil&Gas",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ADANIENSOL",
+    "name": "Adani Energy Solutions",
+    "sector": "Power",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India",
+    "sector": "Power",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "PERSISTENT",
+    "name": "Persistent Systems",
+    "sector": "IT",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Limited",
+    "sector": "Technology / Information Technology Services",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "APLAPOLLO",
+    "name": "APL Apollo Tubes Limited",
+    "sector": "Basic Materials / Steel",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland",
+    "sector": "Auto",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "CESC",
+    "name": "CESC Ltd",
+    "sector": "Power",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "GRSE",
+    "name": "GRSE",
+    "sector": "Defence",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "OFSS",
+    "name": "Oracle Financial Svcs",
+    "sector": "IT",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp",
+    "sector": "Oil & Gas",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "IMFA",
+    "name": "Indian Metals & Ferro Alloys",
+    "sector": "Metals",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "LLOYDSME",
+    "name": "Lloyds Metals and Energy",
+    "sector": "Metals",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "ABB",
+    "name": "ABB India",
+    "sector": "Capital Goods",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  },
+  {
+    "symbol": "COFORGE",
+    "name": "Coforge",
+    "sector": "IT",
+    "tier": "Restricted \u2014 Tracking Only",
+    "note": "Historical backtest was clean, but the stock has not meaningfully recovered toward its prior all-time high within a reasonable window \u2014 a pattern associated with a structural decline rather than a healthy, repeating setup. Kept for monitoring only; not eligible for new positions."
+  }
+]

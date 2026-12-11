@@ -1,0 +1,149 @@
+[
+  {
+    "symbol": "NMDC",
+    "name": "NMDC",
+    "sector": "Mining",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "CAMS",
+    "name": "CAMS",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "NHPC",
+    "name": "NHPC",
+    "sector": "Power/PSU",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam",
+    "sector": "Infra/Railways",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "GAIL",
+    "name": "GAIL India",
+    "sector": "Oil&Gas/PSU",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank",
+    "sector": "Banks",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "RECLTD",
+    "name": "REC Limited",
+    "sector": "PSU Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "ANANDRATHI",
+    "name": "Anand Rathi Wealth",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "TORNTPHARM",
+    "name": "Torrent Pharmaceuticals",
+    "sector": "Pharma",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement",
+    "sector": "Cement",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "CHOICEIN",
+    "name": "Choice International",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "PFC",
+    "name": "Power Finance Corp",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "HINDCOPPER",
+    "name": "Hindustan Copper",
+    "sector": "Metals",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "SUZLON",
+    "name": "Suzlon Energy",
+    "sector": "Renewable Energy",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "SANDUMA",
+    "name": "Sandur Manganese",
+    "sector": "Mining",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "CANBK",
+    "name": "Canara Bank",
+    "sector": "Banking",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "BANKINDIA",
+    "name": "Bank of India",
+    "sector": "Banking",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "HINDZINC",
+    "name": "Hindustan Zinc",
+    "sector": "Basic Materials / Other Industrial Metals",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "BANKBARODA",
+    "name": "Bank of Baroda",
+    "sector": "Finance",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "SJVN",
+    "name": "SJVN Ltd",
+    "sector": "Power/PSU",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints",
+    "sector": "Consumer",
+    "tier": "Restricted \u2014 Oversold-Recovery Only",
+    "note": "Same underlying concern as tracking-only names (weak recovery toward prior highs), but still clears the bar for the oversold-recovery screen specifically \u2014 eligible only under that one approach."
+  }
+]

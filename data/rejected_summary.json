@@ -1,0 +1,57 @@
+[
+  {
+    "category": "grinder",
+    "description": "Clean historical win rate, but the stock never meaningfully recovered toward its all-time high \u2014 a sign the backtest sits inside a structural decline rather than a healthy, repeating pattern.",
+    "count": 1469
+  },
+  {
+    "category": "liquidity",
+    "description": "Average daily traded value too thin for reliable entry/exit at scale.",
+    "count": 346
+  },
+  {
+    "category": "low_trade_count",
+    "description": "Too few historical trades in a 10-year backtest to trust the win rate/return numbers.",
+    "count": 225
+  },
+  {
+    "category": "low_liquidity",
+    "description": "Average daily traded value too thin for reliable entry/exit at scale.",
+    "count": 83
+  },
+  {
+    "category": "fundamental_redflag",
+    "description": "A fundamental red flag (e.g. governance, audit, promoter, insolvency-related) surfaced during review.",
+    "count": 17
+  },
+  {
+    "category": "unknown_stat_filter",
+    "description": "Filtered on a statistical check whose specific reason wasn't preserved in the log.",
+    "count": 8
+  },
+  {
+    "category": "negative_expectancy",
+    "description": "Historical average return per trade is negative or near-zero after accounting for losses.",
+    "count": 7
+  },
+  {
+    "category": "resilience_slow_recovery",
+    "description": "Under watch \u2014 recovery toward prior highs has stalled or started reversing across recent windows; not an outright reject yet.",
+    "count": 5
+  },
+  {
+    "category": "sector_policy",
+    "description": "Excluded on a sector-level policy decision rather than individual stock performance.",
+    "count": 4
+  },
+  {
+    "category": "low_win_rate",
+    "description": "Historical win rate below the minimum bar for inclusion.",
+    "count": 3
+  },
+  {
+    "category": "sme_ineligible",
+    "description": "SME-board listing \u2014 excluded by eligibility rules (not a main-board, freely tradeable listing).",
+    "count": 1
+  }
+]
