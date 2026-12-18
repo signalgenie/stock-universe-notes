@@ -39,7 +39,7 @@ across every stock so results are comparable. Key checks:
 
 ## Files (`/data`)
 
-**Easiest way to read it:** open [`data/stock_universe.xlsx`](data/stock_universe.xlsx) in Excel or Google Sheets. One sheet per JSON file below, with filters and frozen headers. The JSON files remain the source for anyone using the data in code.
+**Easiest way to read it:** open [`data/stock_universe.xlsx`](data/stock_universe.xlsx) in Excel or Google Sheets. One sheet per JSON file below, with filters and frozen headers. The JSON files remain the source for anyone using the data in code. The workbook is rebuilt automatically when the JSON changes (`scripts/build_excel.py`, run by a GitHub Action).
 
 | File | Contents |
 |---|---|
