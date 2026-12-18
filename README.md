@@ -39,6 +39,8 @@ across every stock so results are comparable. Key checks:
 
 ## Files (`/data`)
 
+**Easiest way to read it:** open [`data/stock_universe.xlsx`](data/stock_universe.xlsx) in Excel or Google Sheets. One sheet per JSON file below, with filters and frozen headers. The JSON files remain the source for anyone using the data in code.
+
 | File | Contents |
 |---|---|
 | `active.json` | Stocks eligible for new entries. |
